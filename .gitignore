@@ -27,3 +27,4 @@ Thumbs.db
 # 其他无关文件
 legs.py
 *.txt
+.codex
